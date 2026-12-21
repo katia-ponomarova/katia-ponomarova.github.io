@@ -90,4 +90,22 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://katia-ponomarova.github.io/de/cases/muka.html"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://katia-ponomarova.github.io/ua/cases/muka.html"/>
   </url>
+  <url>
+    <loc>https://katia-ponomarova.github.io/cases/nauryz.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://katia-ponomarova.github.io/cases/nauryz.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://katia-ponomarova.github.io/de/cases/nauryz.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://katia-ponomarova.github.io/ua/cases/nauryz.html"/>
+  </url>
+  <url>
+    <loc>https://katia-ponomarova.github.io/de/cases/nauryz.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://katia-ponomarova.github.io/cases/nauryz.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://katia-ponomarova.github.io/de/cases/nauryz.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://katia-ponomarova.github.io/ua/cases/nauryz.html"/>
+  </url>
+  <url>
+    <loc>https://katia-ponomarova.github.io/ua/cases/nauryz.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://katia-ponomarova.github.io/cases/nauryz.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://katia-ponomarova.github.io/de/cases/nauryz.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://katia-ponomarova.github.io/ua/cases/nauryz.html"/>
+  </url>
 </urlset>
